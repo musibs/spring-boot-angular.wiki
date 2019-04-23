@@ -1,1 +1,1 @@
-&copy; Developed By [Somnath Musib](http://musibs.github.io)
+Developed By [Somnath Musib](http://musibs.github.io)
