@@ -4,7 +4,7 @@ In this Donor application, blood donor information is managed through four basic
 
 * Adding a new Donor in the system
 * View a donor information
-* Update a donor indormation
+* Update a donor information
 * Remove a donor
 
 It uses Angular Material Design to design various UI components. Spring Boot is used as a backend engine and provide support of CRUD operation.
